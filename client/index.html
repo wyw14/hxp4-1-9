@@ -19,6 +19,10 @@
         <span class="score-label">最高记录</span>
         <span id="high-score" class="score-value">0</span>
       </div>
+      <div class="score-item" id="practice-mode-indicator" style="display:none;">
+        <span class="score-label">模式</span>
+        <span class="score-value practice">练习</span>
+      </div>
     </div>
 
     <div id="game-status" class="game-status">点击开始按钮开始游戏</div>
@@ -32,6 +36,8 @@
 
     <div class="controls">
       <button id="start-btn" class="start-btn">开始游戏</button>
+      <button id="mistakes-btn" class="mistakes-btn">📖 错题本</button>
+      <button id="exit-practice-btn" class="exit-practice-btn" style="display:none;">退出练习</button>
     </div>
 
     <div class="instructions">
@@ -39,7 +45,20 @@
       <p>1. 观察亮起的按钮顺序</p>
       <p>2. 按相同顺序点击按钮</p>
       <p>3. 每过一关，序列增加一个</p>
-      <p>4. 按错一次即游戏结束</p>
+      <p>4. 按错一次即游戏结束，失败序列会自动保存到错题本</p>
+    </div>
+  </div>
+
+  <div id="mistakes-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>📖 错题本</h2>
+        <button id="close-modal-btn" class="close-btn">&times;</button>
+      </div>
+      <div class="modal-actions">
+        <button id="clear-mistakes-btn" class="clear-btn">清空错题本</button>
+      </div>
+      <div id="mistakes-list" class="mistakes-list"></div>
     </div>
   </div>
 

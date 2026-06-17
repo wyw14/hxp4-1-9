@@ -1,0 +1,12 @@
+[
+  {
+    "id": "1781635581898np4p9e",
+    "sequence": [
+      "red",
+      "blue"
+    ],
+    "failedAt": 1781635581898,
+    "wrongColor": "green",
+    "expectedColor": "red"
+  }
+]
